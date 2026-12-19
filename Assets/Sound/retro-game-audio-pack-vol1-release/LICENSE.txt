@@ -1,0 +1,77 @@
+Retro Game Audio Pack Vol.1 -- LICENSE
+========================================
+
+[ 日本語 ]
+
+本パックに収録されている全ての音源(BGM 30曲・SFX 300個、静止版・ループ版含む)は、
+制作者(カラクリ工房)が自作コード(numpy/scipyによる直接波形合成、および自作アルゴリズムに
+よるMIDI作曲)で制作したオリジナル作品です。既存の音源サンプル・生成AI音楽・著作権のある
+既存メロディの引用は一切含まれていません。
+
+【利用規約】
+- 商用・非商用を問わず、ゲーム・動画・配信等へのご利用が可能です
+- クレジット表記は不要です(任意で構いません)
+- 加工・改変は自由です
+- 素材単体、またはパックとしての再配布・再販売は禁止します
+  (本パックを購入したうえでのゲーム/動画作品への組み込みは「再配布」にはあたりません)
+- 本パックは現状有姿(AS IS)で提供され、いかなる保証もありません。本パックの利用により
+  生じたいかなる損害についても、制作者は責任を負いません
+
+【サウンドフォントについて(ローファイ楽曲のレンダリングにのみ使用)】
+ローファイ楽曲(21〜30)の制作過程で、レンダリング用ツールとして FluidR3_GM.sf2 という
+無料・MITライセンスのサウンドフォントを使用しました。このサウンドフォント自体は本パックに
+同梱・再配布されるものではなく、あくまで制作時の音源として使用したものです。
+出典・ライセンス全文は本ファイル末尾に掲載しています。
+
+
+[ English ]
+
+All audio in this pack (30 BGM tracks + 300 SFX, including static and seamless-loop
+versions) is an original work created entirely with self-written code (direct waveform
+synthesis via numpy/scipy, and rule-based algorithmic MIDI composition). No existing
+audio samples, AI-generated music, or copyrighted melodies were used at any point.
+
+TERMS OF USE
+- Free to use in commercial and non-commercial games, videos, streams, and other projects
+- Credit is not required (though appreciated)
+- Editing / modifying the audio is allowed
+- Redistribution or resale of the assets themselves (individually or as a pack) is
+  prohibited. Using the assets inside a finished game/video that you sell does NOT
+  count as redistribution.
+- Provided AS IS, with no warranty of any kind. The creator is not liable for any
+  damages arising from the use of this pack.
+
+ABOUT THE SOUNDFONT (used only to render the lofi tracks)
+While composing the lofi tracks (21-30), the free, MIT-licensed soundfont
+"FluidR3_GM.sf2" was used as a rendering tool. The soundfont itself is not bundled
+with or redistributed as part of this pack -- it was only used as an instrument
+during production. Full attribution and license text below.
+
+
+----------------------------------------------------------------------
+FluidR3_GM.sf2 -- attribution / 出典表記
+----------------------------------------------------------------------
+Author: Frank Wen <getfrank@gmail.com>
+Copyright (c) 2000-2002, 2008 Frank Wen
+License: MIT
+Source verified via official Debian package metadata:
+  https://sources.debian.org/data/main/f/fluid-soundfont/3.1-5.2/debian/copyright
+
+"I hereby release Fluid under the MIT license, as described in COPYING."
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this
+software and associated documentation files (the "Software"), to deal in the Software
+without restriction, including without limitation the rights to use, copy, modify,
+merge, publish, distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice shall be included in all copies
+or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE
+OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
